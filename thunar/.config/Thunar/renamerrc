@@ -1,10 +1,22 @@
 [Configuration]
 LastActiveMode=THUNAR_RENAMER_MODE_NAME
-LastActiveRenamer=ThunarSbrInsertRenamer
+LastActiveRenamer=ThunarSbrNumberRenamer
 
 [ThunarSbrInsertRenamer]
 Offset=0
-Text=_8K
+Text=\ - pad
 Mode=THUNAR_SBR_INSERT_MODE_INSERT
 OffsetMode=THUNAR_SBR_OFFSET_MODE_RIGHT
+
+[ThunarSbrReplaceRenamer]
+CaseSensitive=FALSE
+Replacement=_
+Pattern=_8k_
+Regexp=FALSE
+
+[ThunarSbrNumberRenamer]
+TextMode=THUNAR_SBR_TEXT_MODE_TN
+Text=tt__wf-
+Mode=THUNAR_SBR_NUMBER_MODE_001002003
+Start=001
 
