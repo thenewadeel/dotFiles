@@ -1,0 +1,14 @@
+[Bookmarks]
+/home/gg/blenderStuff/
+/home/gg/blenderStuff/products/booth/
+[Recent]
+/home/gg/blenderStuff/blends/
+/home/gg/blenderStuff/renders/mfi/draft/
+/home/gg/blenderStuff/hdris/
+/home/gg/blenderStuff/
+/home/gg/blenderStuff/products/final/designer tables/table4/
+/home/gg/blenderStuff/products/final/designer tables/table10/
+/home/gg/Desktop/
+/home/gg/Downloads/dafont/
+/home/gg/blenderStuff/products/final/booth/
+/home/gg/blenderStuff/assets/
